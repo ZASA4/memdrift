@@ -1,0 +1,97 @@
+@layer tokens, reset, materials, workbench;
+
+@layer tokens {
+  :root {
+    --bg-void: #05070a;
+    --bg-obsidian: #090d13;
+    --bg-surface: rgba(13, 18, 27, 0.78);
+    --bg-elevated: rgba(19, 26, 38, 0.88);
+    --bg-well: rgba(6, 9, 14, 0.86);
+
+    --ink-primary: #f1f5f9;
+    --ink-secondary: #9fb0c7;
+    --ink-muted: #677891;
+
+    --emerald-500: #10b981;
+    --emerald-400: #34d399;
+    --emerald-glow: rgba(16, 185, 129, 0.24);
+
+    --cyan-400: #22d3ee;
+    --cyan-500: #06b6d4;
+
+    --amber-400: #fbbf24;
+    --amber-500: #f59e0b;
+    --amber-glow: rgba(245, 158, 11, 0.22);
+
+    --crimson-400: #fb7185;
+    --crimson-500: #f43f5e;
+    --crimson-glow: rgba(244, 63, 94, 0.25);
+
+    --rim-subtle: color-mix(in srgb, #94a3b8 14%, transparent);
+    --rim-bright: color-mix(in srgb, #e2e8f0 24%, transparent);
+    --rim-emerald: color-mix(in srgb, var(--emerald-400) 48%, transparent);
+    --rim-amber: color-mix(in srgb, var(--amber-400) 46%, transparent);
+    --rim-crimson: color-mix(in srgb, var(--crimson-400) 50%, transparent);
+
+    --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, monospace;
+
+    --radius-xs: 5px;
+    --radius-sm: 8px;
+    --radius-md: 11px;
+    --radius-lg: 14px;
+
+    --shadow-elevated: 0 18px 42px rgba(0, 0, 0, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  }
+}
+
+@layer reset {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-void);
+    color: var(--ink-primary);
+    font-family: var(--font-sans);
+    font-size: 13px;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    min-height: 100vh;
+  }
+
+  button, input, textarea, select {
+    font: inherit;
+    color: inherit;
+  }
+
+  code, pre, .tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: rgba(7, 10, 15, 0.7);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(100, 116, 139, 0.35);
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(148, 163, 184, 0.55);
+  }
+}

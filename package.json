@@ -1,0 +1,33 @@
+{
+  "name": "memdrift",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sovereign AI Agent Memory Governance, Bitemporal Decay, Poisoning Defense & 16-Framework Compliance Compiler",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "tsc --noEmit && vite build",
+    "build:standalone": "tsc --noEmit && vite build --config vite.standalone.config.ts",
+    "build:all": "npm run build:standalone && mkdir -p release && cp standalone-dist/index.html release/memdrift-offline.html && npm run build && cp standalone-dist/index.html dist/memdrift-offline.html"
+  },
+  "dependencies": {
+    "@zag-js/react": "^1.12.0",
+    "@zag-js/tabs": "^1.12.0",
+    "gsap": "^3.12.7",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "@webgpu/types": "^0.1.56",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0",
+    "vite-plugin-singlefile": "^2.0.2",
+    "vitest": "^3.0.7"
+  }
+}

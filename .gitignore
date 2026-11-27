@@ -1,0 +1,9 @@
+node_modules/
+dist/
+standalone-dist/
+release/
+__pycache__/
+*.pyc
+.DS_Store
+*.tsbuildinfo
+coverage/
